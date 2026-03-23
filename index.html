@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task1</title>
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="container-fluid mt-3 layout-container">
+      <div id="Top"></div>
+      <div class="row justify-content-between justify-content-lg-center">
+        <div class="col-auto text-lg-center" style="height: 54px">
+          <img src="./Pics/Logo.png" alt="Logo" class="img-fluid logo" />
+        </div>
+
+        <div class="col-auto d-lg-none">
+          <button>
+            <img
+              src="./Pics/toggle-button.png"
+              alt="toggle-button"
+              class="img-fluid"
+            />
+          </button>
+        </div>
+
+        <div class="container d-none d-lg-block">
+          <div class="row justify-content-center mt-3 mb-3">
+            <div class="col-auto">
+              <a href="#Top" data-en="Home" data-ar="الرئيسية">Home</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="About" data-ar="عن المصور">About</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Portfolio" data-ar="الأعمال">Portfolio</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Services" data-ar="الخدمات">Services</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Contact" data-ar="تواصل معي">Contact</a>
+            </div>
+            <div class="col-auto d-flex align-items-center">
+              <button
+                class="lang-toggle"
+                onclick="toggleLanguage()"
+                id="langBtn"
+              >
+                العربية
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-background">
+          <div class="layer">
+            <div
+              class="text-center fs-1"
+              data-en="The Fashion Industry through a Lense"
+              data-ar="عالم الموضة من خلال العدسة"
+            >
+              The Fashion Industry through a Lense
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container-fluid layout-container">
+        <section class="row mt-3">
+          <div class="col-12 col-lg-3 img-link-pics img-links-pic1 mb-5 gap-2">
+            <div
+              class="img-links-layer d-flex justify-content-center align-items-end pb-4"
+            >
+              <a
+                href="#top"
+                class="text-decoration-none text-uppercase fw-medium d-flex align-items-center"
+              >
+                <span data-en="View Portfolio" data-ar="عرض الأعمال"
+                  >View Portfolio</span
+                >
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-3 img-link-pics img-links-pic2 mb-5 gap-2">
+            <div
+              class="img-links-layer d-flex justify-content-center align-items-end pb-4"
+            >
+              <a
+                href="#top"
+                class="text-decoration-none text-uppercase fw-medium d-flex align-items-center"
+              >
+                <span data-en="Biography" data-ar="السيرة الذاتية"
+                  >Biography</span
+                >
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-3 img-link-pics img-links-pic3 mb-5 gap-2">
+            <div
+              class="img-links-layer d-flex justify-content-center align-items-end pb-4"
+            >
+              <a
+                href="#top"
+                class="text-decoration-none text-uppercase fw-medium d-flex align-items-center"
+              >
+                <span data-en="Services" data-ar="الخدمات">Services</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-3 img-link-pics img-links-pic4 mb-5 gap-2">
+            <div
+              class="img-links-layer d-flex justify-content-center align-items-end pb-4"
+            >
+              <a
+                href="#top"
+                class="text-decoration-none text-uppercase fw-medium d-flex align-items-center"
+              >
+                <span data-en="Contact" data-ar="تواصل معي">Contact</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Hero 2 / Bio -->
+      <section>
+        <div class="Hero-2-background">
+          <div class="layer-2 d-flex flex-column justify-content-end pb-4">
+            <div class="container">
+              <div class="row">
+                <div class="col-12 col-md-1">
+                  <div class="container layout-container">
+                    <div class="socail-links row mb-4">
+                      <div class="col-auto col-md-12 mb-3">
+                        <a href="#Top"
+                          ><img
+                            src="./Pics/youtube.png"
+                            alt="youtube"
+                            class="img-fluid"
+                        /></a>
+                      </div>
+                      <div class="col-auto col-md-12 mb-3">
+                        <a href="#Top"
+                          ><img
+                            src="./Pics/linkedin.png"
+                            alt="linkedin"
+                            class="img-fluid"
+                        /></a>
+                      </div>
+                      <div class="col-auto col-md-12 mb-3">
+                        <a href="#Top"
+                          ><img
+                            src="./Pics/instagram(1).png"
+                            alt="instagram"
+                            class="img-fluid"
+                        /></a>
+                      </div>
+                      <div class="col-auto col-md-12 mb-3">
+                        <a href="#Top"
+                          ><img
+                            src="./Pics/facebook.png"
+                            alt="facebook"
+                            class="img-fluid"
+                        /></a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-9">
+                  <div class="container layout-container">
+                    <div class="text-start" style="color: #949494">
+                      <p
+                        class="fs-6 mb-3 text-white"
+                        data-en="Lorem ipsum d ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur"
+                        data-ar="لوريم إيبسوم هو نص وهمي يُستخدم في صناعة الطباعة والتنضيد. لوريم إيبسوم هو المعيار للنص الوهمي منذ القرن السادس عشر."
+                      >
+                        Lorem ipsum d ligula consectetur, ultrices mauris.
+                        Maecenas vitae mattis tellus. Nullam quis imperdiet
+                        augue. Vestibulum auctor ornare leo, non suscipit magna
+                        interdum eu. Curabitur
+                      </p>
+                      <p
+                        class="fs-6 mb-3"
+                        data-en="Lorem ipsum d ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur"
+                        data-ar="تُعدّ هذه المهنة من أكثر المجالات إبداعاً، حيث تجمع بين الفن والتقنية لإنتاج صور تعكس جماليات عالم الموضة بشكل احترافي ومبتكر."
+                      >
+                        Lorem ipsum d ligula consectetur, ultrices mauris.
+                        Maecenas vitae mattis tellus. Nullam quis imperdiet
+                        augue. Vestibulum auctor ornare leo, non suscipit magna
+                        interdum eu. Curabitur
+                      </p>
+                      <p
+                        class="fs-6 mb-3"
+                        data-en="Lorem ipsum d ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur"
+                        data-ar="أعمل على التقاط لحظات الإبداع الحقيقية في عالم الأزياء، مع الحرص على إبراز التفاصيل الدقيقة التي تجعل كل صورة عملاً فنياً متكاملاً ومميزاً."
+                      >
+                        Lorem ipsum d ligula consectetur, ultrices mauris.
+                        Maecenas vitae mattis tellus. Nullam quis imperdiet
+                        augue. Vestibulum auctor ornare leo, non suscipit magna
+                        interdum eu. Curabitur
+                      </p>
+                      <p
+                        class="fs-6 mb-5"
+                        data-en="Lorem ipsum d ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non suscipit magna interdum eu. Curabitur"
+                        data-ar="بفضل سنوات من الخبرة والشغف بالتصوير، أقدم خدمات متكاملة تشمل التصوير والتعديل والتلميع لضمان الحصول على أفضل النتائج دائماً."
+                      >
+                        Lorem ipsum d ligula consectetur, ultrices mauris.
+                        Maecenas vitae mattis tellus. Nullam quis imperdiet
+                        augue. Vestibulum auctor ornare leo, non suscipit magna
+                        interdum eu. Curabitur
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="container layout-container">
+              <a
+                href="#Top"
+                class="Read-link"
+                data-en="Read Full Bio"
+                data-ar="اقرأ السيرة الكاملة"
+                >Read Full Bio</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio -->
+      <section class="portfolio-section layout-container">
+        <div class="row justify-content-between align-items-center mb-5">
+          <div class="col-12 col-md-auto text-center text-md-start">
+            <h2 class="mb-0" data-en="Portfolio" data-ar="الأعمال">
+              Portfolio
+            </h2>
+          </div>
+          <div
+            class="col-12 col-md-auto text-center text-md-end mt-3 mt-md-0 d-none d-md-block"
+          >
+            <a
+              href="#Top"
+              class="view-portfolio-link"
+              data-en="View Portfolio"
+              data-ar="عرض الأعمال"
+              >View Portfolio</a
+            >
+          </div>
+        </div>
+
+        <div class="container-fluid">
+          <div class="row g-2 g-md-3">
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/1.png" alt="1" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/2.png" alt="2" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/3.png" alt="3" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/4.png" alt="4" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/5.png" alt="5" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/6.png" alt="6" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/7.png" alt="7" class="img-fluid w-100" />
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <img src="./Pics/8.png" alt="8" class="img-fluid w-100" />
+            </div>
+          </div>
+        </div>
+
+        <div class="container text-center view-link d-md-none">
+          <a href="#Top" data-en="View Portfolio" data-ar="عرض الأعمال"
+            >View Portfolio</a
+          >
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="layout-container">
+        <div class="container text-center services-section mb-5">
+          <h2 data-en="Services" data-ar="الخدمات">Services</h2>
+        </div>
+
+        <div class="container">
+          <div class="row align-items-center mb-5">
+            <div class="col-12 col-md-4">
+              <div class="text-center text-md-start services-container">
+                <h3
+                  class="fs-5 fs-md-4"
+                  data-en="Photoshoot"
+                  data-ar="جلسة تصوير"
+                >
+                  Photoshoot
+                </h3>
+                <p
+                  class="fs-6"
+                  data-en="Nam et quam sit amet turpis finibus maximus tempor eget augue. Aenean at ultricies lorem. Sed egestas ligula tortor,"
+                  data-ar="نقدم جلسات تصوير احترافية للأزياء والموضة بمعدات متطورة وإضاءة مثالية لإبراز جمال كل تفصيل."
+                >
+                  Nam et quam sit amet turpis finibus maximus tempor eget augue.
+                  Aenean at ultricies lorem. Sed egestas ligula tortor,
+                </p>
+                <div>
+                  <a href="#Top" data-en="EXPLORE" data-ar="استكشف">EXPLORE</a>
+                </div>
+              </div>
+
+              <div class="text-center text-md-start services-container">
+                <h3
+                  class="fs-5 fs-md-4"
+                  data-en="Editing"
+                  data-ar="تعديل الصور"
+                >
+                  Editing
+                </h3>
+                <p
+                  class="fs-6"
+                  data-en="Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur"
+                  data-ar="خدمات تعديل احترافية للصور تشمل تصحيح الألوان والإضاءة وإزالة العيوب لتحقيق النتيجة المثالية."
+                >
+                  Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur
+                </p>
+                <div>
+                  <a href="#Top" data-en="EXPLORE" data-ar="استكشف">EXPLORE</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4 text-center my-4 my-md-0">
+              <img src="./Pics/Services.png" alt="Services" class="img-fluid" />
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div class="text-center text-md-start services-container">
+                <h3
+                  class="fs-5 fs-md-4"
+                  data-en="Retouching"
+                  data-ar="تلميع الصور"
+                >
+                  Retouching
+                </h3>
+                <p
+                  class="fs-6"
+                  data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna"
+                  data-ar="نوفر خدمة تلميع الصور باحترافية عالية للحصول على إطلالة نهائية مثالية تلائم معايير صناعة الموضة."
+                >
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                  do eiusmod tempor incididunt ut labore et dolore magna
+                </p>
+                <div>
+                  <a href="#Top" data-en="EXPLORE" data-ar="استكشف">EXPLORE</a>
+                </div>
+              </div>
+
+              <div class="text-center text-md-start services-container">
+                <h3 class="fs-5 fs-md-4" data-en="Lightning" data-ar="الإضاءة">
+                  Lightning
+                </h3>
+                <p
+                  class="fs-6"
+                  data-en="Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                  data-ar="تصميم إضاءة استوديو متكاملة ومدروسة لكل جلسة تصوير لضمان أفضل نتيجة بصرية ممكنة."
+                >
+                  Excepteur sint occaecat cupidatat non proident, sunt in culpa
+                  qui officia deserunt mollit anim id est laborum.
+                </p>
+                <div>
+                  <a href="#Top" data-en="EXPLORE" data-ar="استكشف">EXPLORE</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feedback -->
+      <section class="feedback-container">
+        <div class="text-center text-md-start feedback-section">
+          <div
+            class="p fs-5"
+            data-en="Erat placerat. In iaculis arcu eros, eget tempus orci facilisis id. Praesent lorem orci, mattis non efficitur id, ultricies vel nibh. Sed volutpat lacus vitae gravida viverra. Fusce vel tempor elit. Proin tempus, magna id scelerisque vestibulum, nulla ex"
+            data-ar="تجربة رائعة ومميزة! الصور التي التقطها كانت تحفة فنية حقيقية. أسلوبه في العمل احترافي للغاية والنتائج فاقت توقعاتي تماماً. أنصح الجميع بالتعامل معه."
+          >
+            Erat placerat. In iaculis arcu eros, eget tempus orci facilisis id.
+            Praesent lorem orci, mattis non efficitur id, ultricies vel nibh.
+            Sed volutpat lacus vitae gravida viverra. Fusce vel tempor elit.
+            Proin tempus, magna id scelerisque vestibulum, nulla ex
+          </div>
+          <div>
+            <div class="feedback-img">
+              <img
+                src="./Pics/feedback-img.png"
+                alt="feedback-img"
+                class="img-fluid"
+              />
+            </div>
+            <p style="color: white" data-en="Jenny Raulph" data-ar="جيني رالف">
+              Jenny Raulph
+            </p>
+            <p
+              style="color: #949494"
+              data-en="Owner at Girl Gang"
+              data-ar="مالكة Girl Gang"
+            >
+              Owner at Girl Gang
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section>
+        <div class="background-hero3">
+          <div class="layer-3 d-flex justify-content-center align-items-center">
+            <div class="text-center">
+              <div class="h2" data-en="Lets work together" data-ar="لنعمل معاً">
+                Lets work together
+              </div>
+              <div>
+                <a href="#Top" data-en="Get in touch" data-ar="تواصل معي"
+                  >Get in touch</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="layout-container">
+      <div class="text-center footer-section mt-5">
+        <div><img src="./Pics/Logo.png" alt="Logo" /></div>
+        <div class="container">
+          <div class="row justify-content-center mt-5">
+            <div class="col-auto">
+              <a href="#Top" data-en="Facebook" data-ar="فيسبوك">Facebook</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Instagram" data-ar="إنستغرام"
+                >Instagram</a
+              >
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Youtube" data-ar="يوتيوب">Youtube</a>
+            </div>
+            <div class="col-auto">
+              <a href="#Top" data-en="Linkedin" data-ar="لينكدإن">Linkedin</a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="my-5"
+          style="color: white"
+          data-en="Copyright © 2026 Fashion Photography Portfolio | Powered by Fashion Photography Portfolio"
+          data-ar="حقوق النشر © 2026 محفظة أعمال تصوير الأزياء | مدعوم من محفظة أعمال تصوير الأزياء"
+        >
+          Copyright © 2026 Fashion Photography Portfolio | Powered by Fashion
+          Photography Portfolio
+        </div>
+      </div>
+    </footer>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
